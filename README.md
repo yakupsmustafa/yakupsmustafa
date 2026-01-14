@@ -1,16 +1,42 @@
-## Hi there 👋
+# 👋 Hi there, I'm Yakup 
 
-<!--
-**yakupsmustafa/yakupsmustafa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Engineering student with an interest in software development, embedded systems, and artificial intelligence.  
+🧠 Focused on building a strong foundation in programming and algorithmic concepts.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💡 Areas of Interest
+- 🐍 Python
+- ☕ Java
+- 🗄️ SQL
+- 🧩 Data Structures
+- 🤖 Machine Learning
+- 🧠 Artificial Intelligence
+
+---
+
+## 🛠 Languages & Technologies
+- 🔹 **C**
+- 🐍 **Python**
+- 💻 **C#**
+- 🤖 **ROS** *(currently learning)*
+
+---
+
+## 🧠 Concepts
+- 📐 Object-Oriented Programming
+- 📊 Algorithm Analysis
+- 🧱 Basic Design Patterns
+- 🧩 Problem Solving
+
+
+---
+
+## 📌 Projects
+> 🚧 Projects will be added as they are completed and improved.
+
+---
+
+## 📫 Contact
+- 🐙 GitHub: https://github.com/yakupsmustafa  
+- 💼 LinkedIn: https://www.linkedin.com/in/yakup-%C5%9Feyhmustafa-9382b12a8
